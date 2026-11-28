@@ -1,0 +1,10 @@
+recordId,itemId,itemTitle,mediaType,borrowerName,borrowingDate,dueDate,returned
+LR001,101,Java Programming,Book,Roni,01-10-2026,15-10-2026,true
+LR002,101,Java Programming,Book,Sadia,01-11-2026,15-11-2026,false
+LR003,102,Science Monthly,Magazine,Fahim,10-11-2026,17-11-2026,false
+LR004,103,Java Tutorial DVD,DVD,Nadia,28-11-2026,01-12-2026,false
+LR005,101,Java Programming,Book,Karim,15-09-2026,29-09-2026,true
+LR006,104,Data Structures in Java,Book,Hasan,25-11-2026,09-12-2026,false
+LR007,105,Tech Today,Magazine,Tania,05-11-2026,12-11-2026,true
+LR008,106,Clean Code Documentary,DVD,Arif,18-11-2026,21-11-2026,false
+LR002,101,Java Programming,Book,Sadia,01-11-2026,15-11-2026,false
